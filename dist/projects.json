@@ -1,5 +1,21 @@
 [
   {
+    "title": "The Work You Can Finish",
+    "slug": "the-work-you-can-finish",
+    "pages": 32,
+    "category": "Books",
+    "pdf_name": "01-The-Work-You-Can-Finish/Exports/The-Work-You-Can-Finish-Interior.pdf",
+    "viewing_pages": 33
+  },
+  {
+    "title": "From Idea to First Client",
+    "slug": "from-idea-to-first-client",
+    "pages": 40,
+    "category": "Workbooks",
+    "pdf_name": "02-From-Idea-to-First-Client/Exports/From-Idea-to-First-Client-Interior.pdf",
+    "viewing_pages": 41
+  },
+  {
     "title": "Clearpath-Coaching",
     "slug": "clearpath-coaching",
     "pages": 28,
